@@ -39,7 +39,8 @@ public class MiddleClickOverride {
             "Pet Sitter",
             "Transfer to Profile",
             "Attribute Transfer",
-            "Hunting Box"
+            "Hunting Box",
+            "Composter"
     );
     private static final HashSet<String> matchWhitelist = Sets.newHashSet(
             "Your Equipment and Stats",
